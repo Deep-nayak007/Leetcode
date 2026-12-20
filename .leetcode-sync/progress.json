@@ -1,0 +1,30 @@
+{
+  "version": 1,
+  "updatedAt": "2026-12-20T20:56:45.157Z",
+  "syncedSubmissionIds": [
+    "2221444247"
+  ],
+  "submissionsSynced": 1,
+  "existingProblemCount": 48,
+  "problems": {
+    "tenth-line": {
+      "questionId": "195",
+      "frontendId": "195",
+      "title": "Tenth Line",
+      "difficulty": "Easy",
+      "language": "bash",
+      "languageName": "Bash",
+      "submissionId": "2221444247",
+      "submittedAt": "2026-12-20T20:56:25.000Z",
+      "path": "195-tenth-line/tenth-line.sh",
+      "url": "https://leetcode.com/problems/tenth-line/submissions/2221444247/",
+      "latestByExtension": {
+        "sh": {
+          "submissionId": "2221444247",
+          "submittedAt": "2026-12-20T20:56:25.000Z",
+          "path": "195-tenth-line/tenth-line.sh"
+        }
+      }
+    }
+  }
+}
