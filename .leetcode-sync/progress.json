@@ -1,12 +1,13 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-20T21:25:30.912Z",
+  "updatedAt": "2026-12-20T23:24:34.055Z",
   "syncedSubmissionIds": [
     "2221444247",
     "2221450359",
-    "2221450473"
+    "2221450473",
+    "2221470958"
   ],
-  "submissionsSynced": 3,
+  "submissionsSynced": 4,
   "existingProblemCount": 48,
   "problems": {
     "tenth-line": {
@@ -44,6 +45,25 @@
           "submissionId": "2221450473",
           "submittedAt": "2026-12-20T21:25:26.000Z",
           "path": "202-happy-number/happy-number.py"
+        }
+      }
+    },
+    "remove-linked-list-elements": {
+      "questionId": "203",
+      "frontendId": "203",
+      "title": "Remove Linked List Elements",
+      "difficulty": "Easy",
+      "language": "python",
+      "languageName": "Python",
+      "submissionId": "2221470958",
+      "submittedAt": "2026-12-20T23:24:27.000Z",
+      "path": "203-remove-linked-list-elements/remove-linked-list-elements.py",
+      "url": "https://leetcode.com/problems/remove-linked-list-elements/submissions/2221470958/",
+      "latestByExtension": {
+        "py": {
+          "submissionId": "2221470958",
+          "submittedAt": "2026-12-20T23:24:27.000Z",
+          "path": "203-remove-linked-list-elements/remove-linked-list-elements.py"
         }
       }
     }
