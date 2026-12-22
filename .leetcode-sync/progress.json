@@ -1,13 +1,14 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-20T23:24:34.055Z",
+  "updatedAt": "2026-12-22T22:45:26.028Z",
   "syncedSubmissionIds": [
     "2221444247",
     "2221450359",
     "2221450473",
-    "2221470958"
+    "2221470958",
+    "2222914367"
   ],
-  "submissionsSynced": 4,
+  "submissionsSynced": 5,
   "existingProblemCount": 48,
   "problems": {
     "tenth-line": {
@@ -64,6 +65,25 @@
           "submissionId": "2221470958",
           "submittedAt": "2026-12-20T23:24:27.000Z",
           "path": "203-remove-linked-list-elements/remove-linked-list-elements.py"
+        }
+      }
+    },
+    "reverse-linked-list": {
+      "questionId": "206",
+      "frontendId": "206",
+      "title": "Reverse Linked List",
+      "difficulty": "Easy",
+      "language": "python",
+      "languageName": "Python",
+      "submissionId": "2222914367",
+      "submittedAt": "2026-12-22T22:43:22.000Z",
+      "path": "206-reverse-linked-list/reverse-linked-list.py",
+      "url": "https://leetcode.com/problems/reverse-linked-list/submissions/2222914367/",
+      "latestByExtension": {
+        "py": {
+          "submissionId": "2222914367",
+          "submittedAt": "2026-12-22T22:43:22.000Z",
+          "path": "206-reverse-linked-list/reverse-linked-list.py"
         }
       }
     }
